@@ -1,0 +1,21 @@
+{
+  "name": "flaming-bot",
+  "version": "1.0.0",
+  "description": "Flaming - Fixed ready-to-run Discord bot (ESM)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "register-commands": "node deploy-commands.js"
+  },
+  "author": "Flaming",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^16.3.1",
+    "mongodb": "^6.20.0",
+    "mongoose": "^7.5.0",
+    "ms": "^2.1.3",
+    "node-fetch": "^3.3.2"
+  }
+}
